@@ -1,0 +1,21 @@
+PROJECT: AI-Based Smart Blind Stick
+
+HARDWARE COMPONENTS:
+
+1. Arduino Nano – Main microcontroller.
+2. HC-SR04 Ultrasonic Sensor (2) – Detects obstacles.
+3. Buzzer (1) – Gives audio alerts when obstacles are detected.
+4. NEO-6M GPS Module (1) – Provides location tracking.
+5. 18650 Battery – Supplies power to the system.
+6. Breadboard – Used for circuit connections.
+7. Jumper Wires – Used to connect components.
+8. Smart Blind Stick – Base structure for mounting components.
+
+SOFTWARE AND TOOLS:
+
+1. Arduino IDE – For writing and uploading code.
+2. Arduino Programming Language (C/C++) – For programming the Arduino Nano.
+
+PROJECT FUNCTION:
+
+The ultrasonic sensors detect nearby obstacles. The buzzer alerts the user, and the GPS module provides location information.
